@@ -1,0 +1,8 @@
+name: GPDupeFix
+version: '${project.version}'
+main: codes.castled.gpdupefix.GPDupeFix
+authors: [castledking, RoboMWM]
+api-version: '1.13'
+depend: [GriefPrevention]
+description: Checks GriefPrevention build permission before an End portal opens.
+website: https://github.com/castledking/GPDupeFix
